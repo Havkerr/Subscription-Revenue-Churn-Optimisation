@@ -27,12 +27,13 @@ The business requires a proactive customer retention approach that connects cust
 
 | Artifact | Description | Link |
 |---|---|---|
-| Business Analysis Report | Business context, industry research, problem statement, project scope and proposed solution | [View](./Artifacts/01_Business_Analysis_Report.pdf) |
-| AS-IS Process Mapping | Subscription lifecycle, stakeholder responsibilities and decision points | [View](./Artifacts/02_AS_IS_Process_Mapping.pdf) |
-| Gap & Root Cause Analysis | Process weaknesses, underlying causes, associated risks and commercial impacts | [View](./Artifacts/03_Gap_and_Root_Cause_Analysis.pdf) |
-| Financial Model | CLV calculation, recurring revenue, cost structures, profit levers, budgeting and forecasting | [View](./Artifacts/04_Financial_Model.xlsx) |
-| Business Case | Implementation costs, expected financial benefits, ROI, payback period and financial risk assessment | [View](./Artifacts/05_Business_Case.pdf) |
-| KPI & Validation Framework | Financial KPIs, performance measurement and solution validation | [View](./Artifacts/06_KPI_and_Validation_Framework.pdf) |
+| Business Analysis Report | Business context, industry research, problem statement, project scope and proposed solution | [View](https://drive.google.com/file/d/1-X7Hx0g7FpwLPawqxXs8d2pIIzksut_l/view?usp=sharing) |
+| AS-IS Process Mapping | Subscription lifecycle, stakeholder responsibilities and decision points | [View](https://drive.google.com/file/d/1Cf6u8R7ZB1lDjqMVsT1Mn4vaqrD77w6K/view?usp=sharing) |
+| Gap Analysis | Process weaknesses, underlying causes, associated risks and commercial impacts | [View](https://docs.google.com/spreadsheets/d/1BvCcMB0FwEFGnjrzvCEFj1tsHQS24NgL/edit?usp=sharing&ouid=102351375115295484061&rtpof=true&sd=true) |
+| Root Cause Analysis | Investigation of potential root causes using the 5 Whys technique. | [View](https://drive.google.com/file/d/18mUcqBvRoNrs_znyKzxmWBJ08LPsk8oJ/view?usp=sharing) |
+| Financial Model | CLV calculation, recurring revenue, cost structures, profit levers, budgeting and forecasting | [View](https://docs.google.com/spreadsheets/d/148ndV9eb2fv9VGoboAZ91K5b9dLUgP3h/edit?usp=sharing&ouid=102351375115295484061&rtpof=true&sd=true) |
+| Business Case | Implementation costs, expected financial benefits, ROI, payback period and financial risk assessment | [View](https://drive.google.com/file/d/1mU8YdcWqLAWQMvp6TC3fdCuzbu--RQMn/view?usp=sharing) |
+| KPI & Validation Framework | Financial KPIs, performance measurement and solution validation | [View](https://docs.google.com/spreadsheets/d/1IGmzJrdrboB6FRS7yGR0fsQpIhYDF9iB/edit?usp=sharing&ouid=102351375115295484061&rtpof=true&sd=true) |
 
 ## Research & Data Sources
 
