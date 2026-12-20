@@ -41,7 +41,7 @@ The analysis is grounded in real-world data, publicly reported financial figures
 
 | Research Source | Application |
 |---|---|
-| Stigg — Subscription Lifecycle Management | Understanding subscription lifecycle and operational processes |
+| [Stigg — Subscription Lifecycle Management](https://www.stigg.io/blog-posts/subscription-lifecycle-management) | Understanding subscription lifecycle and operational processes |
 | [Recurly — State of Subscriptions 2026](https://recurly.com/resources/report/2026-state-of-subscriptions/) | Customer churn trends and subscription industry benchmarks |
 | [MADSACK — Active Churn Prevention](https://www.piano.io/marketing/content/madsack-case-study) | Financial impact of customer retention and revenue recovery |
 | [LES MILLS+ — Customer Retention](https://customer.io/learn/case-studies/les-mills) | Engagement-based customer retention strategies |
