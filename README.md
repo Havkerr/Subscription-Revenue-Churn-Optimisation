@@ -27,7 +27,7 @@ The business requires a proactive customer retention approach that connects cust
 
 | Artifact | Description | Link |
 |---|---|---|
-| BRD | Business and functional requirements | [View](./Artifacts/BRD.pdf) |
+| Business Analysis Report | Business context, industry research, problem statement, project scope and proposed solution | [View](./Artifacts/BRD.pdf) |
 | AS-IS Process Mapping | Subscription lifecycle, stakeholder responsibilities and decision points | [View](https://drive.google.com/file/d/1Cf6u8R7ZB1lDjqMVsT1Mn4vaqrD77w6K/view?usp=sharing) |
 | Gap & Root Cause Analysis | Process weaknesses, associated risks and commercial impacts | [View](./Artifacts/Gap_Analysis.xlsx) |
 | Financial Model | Customer Lifetime Value (CLV) calculation, recurring revenue, cost structure, profit levers, budgeting and forecasting | [View](./Artifacts/Financial_Model.xlsx) |
