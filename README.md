@@ -65,6 +65,22 @@ Financial assumptions and estimated inputs are distinguished from actual reporte
 - Production deployment of the proposed solution.
 - Live customer retention campaigns.
 
+## Key Findings
+
+- ₹55,875 in monthly recurring revenue lost across 125 disengaged churned customers.
+- ₹13.04 lakh in estimated customer lifetime value lost.
+- ₹4.35 lakh in potential lifetime value at risk across 38 active subscribers.
+- 145.3% projected ROI and ₹1.44 lakh projected annual net benefit from the recommended solution.
+
+### Revenue Leakage & Customer Lifetime Value at Risk
+![Revenue Leakage](<img width="1058" height="482" alt="Annotation 2026-12-20 115052" src="https://github.com/user-attachments/assets/c392545f-fa43-4b89-8fee-f0d83355b942" />
+)
+
+### Solution Trade-Off & Financial Evaluation
+![Business Case](<img width="891" height="346" alt="Annotation 2026-12-20 115235" src="https://github.com/user-attachments/assets/a5e113a5-4137-4a79-a934-e6174cb5a6c5" />
+)
+
+
 ## Proposed Solution & Business Requirements
 
 The proposed solution focuses on proactive customer churn prevention through early identification of declining customer engagement and targeted retention interventions.
