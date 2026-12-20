@@ -27,13 +27,11 @@ The business requires a proactive customer retention approach that connects cust
 
 | Artifact | Description | Link |
 |---|---|---|
-| AS-IS Process Mapping | Subscription lifecycle, stakeholder responsibilities and decision points | [View](./Artifacts/AS_IS_Process.pdf) |
-| Gap Analysis | Process weaknesses, associated risks and commercial impacts | [View](./Artifacts/Gap_Analysis.xlsx) |
-| Root Cause Analysis | Investigation of potential causes of customer churn using the 5 Whys technique | [View](./Artifacts/Root_Cause_Analysis.pdf) |
+| BRD | Business and functional requirements | [View](./Artifacts/BRD.pdf) |
+| AS-IS Process Mapping | Subscription lifecycle, stakeholder responsibilities and decision points | [View](https://drive.google.com/file/d/1Cf6u8R7ZB1lDjqMVsT1Mn4vaqrD77w6K/view?usp=sharing) |
+| Gap & Root Cause Analysis | Process weaknesses, associated risks and commercial impacts | [View](./Artifacts/Gap_Analysis.xlsx) |
 | Financial Model | Customer Lifetime Value (CLV) calculation, recurring revenue, cost structure, profit levers, budgeting and forecasting | [View](./Artifacts/Financial_Model.xlsx) |
 | Business Case | Implementation costs, expected financial benefits, ROI, payback period and financial risk assessment | [View](./Artifacts/Business_Case.pdf) |
-| BRD | Business and functional requirements | [View](./Artifacts/BRD.pdf) |
-| Functional Prototype | Demonstration of the proposed solution | [View](./Artifacts/Functional_Prototype.xlsx) |
 | KPI & Validation Framework | Financial KPIs, performance measurement and solution validation | [View](./Artifacts/KPI_Validation.pdf) |
 
 ## Research & References
