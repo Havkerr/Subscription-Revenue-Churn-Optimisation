@@ -73,12 +73,12 @@ Financial assumptions and estimated inputs are distinguished from actual reporte
 - 145.3% projected ROI and ₹1.44 lakh projected annual net benefit from the recommended solution.
 
 ### Revenue Leakage & Customer Lifetime Value at Risk
-![Revenue Leakage](<img width="1058" height="482" alt="Annotation 2026-12-20 115052" src="https://github.com/user-attachments/assets/c392545f-fa43-4b89-8fee-f0d83355b942" />
-)
+
+<img width="1058" alt="Revenue Leakage" src="https://github.com/user-attachments/assets/c392545f-fa43-4b89-8fee-f0d83355b942" />
 
 ### Solution Trade-Off & Financial Evaluation
-![Business Case](<img width="891" height="346" alt="Annotation 2026-12-20 115235" src="https://github.com/user-attachments/assets/a5e113a5-4137-4a79-a934-e6174cb5a6c5" />
-)
+
+<img width="891" alt="Business Case" src="https://github.com/user-attachments/assets/a5e113a5-4137-4a79-a934-e6174cb5a6c5" />
 
 
 ## Proposed Solution & Business Requirements
